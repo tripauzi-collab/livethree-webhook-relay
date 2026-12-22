@@ -1,0 +1,14 @@
+{
+  "name": "livethree-webhook-relay",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Personal Free Cloudflare Workers Webhook Relay (WebSocket Hibernation) for LiveThree Studio — SociaBuzz TRIBE & Saweria.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}
